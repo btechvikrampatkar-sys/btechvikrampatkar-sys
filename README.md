@@ -3,7 +3,13 @@ I am studying VLSI, embedded systems and 5G communication. I have programmed in 
 
 
 ## 🌐 Socials:
-
+LinkedIn: www.linkedin.com/in/vikram-sadanand-patkar-a4920b29a
+Instagram1: https://www.instagram.com/patkartist?evlk=b2d2bXpwYjhyczl0 
+Instagram2: https://www.instagram.com/patkarantir?fqnt=MWg3YWxlMHdzYmYwdA==
+Discord: https://discord.gg/UKWFppZu9G
+Telegram: t.me/vikrampatkar
+Reddit: https://www.reddit.com/u/East_Competition579/s/LtMpE2HSrJ
+Email: btechvikrampatkar@gmail.com
 
 # 💻 Tech Stack:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
