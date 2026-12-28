@@ -23,5 +23,3 @@ I am studying VLSI, embedded systems and 5G communication. I have programmed in 
 
 ---
 [![](https://komarev.com/ghpvc/?username=btechvikrampatkar-sys&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
